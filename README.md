@@ -1,12 +1,14 @@
 # CampusVerse
 
-A World of Campus Activities.
+**A World of Campus Activities.**
 
 CampusVerse is a college event management platform designed to showcase campus events and department merchandise in one place.
 
+**GitHub Repository:** https://github.com/dukthamaye/CampusVerse
+
 ## Features
 
-- Home page showcasing upcoming campus activities.
+- Home page showcasing campus activities.
 - Browse events across CSE, IT, EEE and MECH departments.
 - Filter events by department and category.
 - View individual event details and posters.
@@ -35,27 +37,26 @@ CampusVerse is a college event management platform designed to showcase campus e
 
 ## Project Structure
 
+```text
 CampusVerse/
-|
-|-- backend/
-|   |-- config/
-|   |-- controllers/
-|   |-- middleware/
-|   |-- models/
-|   |-- routes/
-|   |-- server.js
-|   |-- package.json
-|   |-- .env.example
-|
-|-- frontend/
-|   |-- public/
-|   |   |-- posters/
-|   |   |-- tshirts/
-|   |-- src/
-|   |-- package.json
-|
-|-- .gitignore
-|-- README.md
+├── backend/
+│   ├── config/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── server.js
+│   ├── package.json
+│   └── .env.example
+├── frontend/
+│   ├── public/
+│   │   ├── posters/
+│   │   └── tshirts/
+│   ├── src/
+│   └── package.json
+├── .gitignore
+├── README.md
+└── package.json
+```
 
 ## Prerequisites
 
@@ -67,57 +68,62 @@ CampusVerse/
 
 ### 1. Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
-
+```bash
+git clone https://github.com/dukthamaye/CampusVerse.git
 cd CampusVerse
+```
 
 ### 2. Setup the backend
 
+```bash
 cd backend
-
 npm install
+```
 
 Create a `.env` file inside the backend folder and add:
 
+```env
 JWT_SECRET=your_own_secure_secret
+```
+
+Use your own secure secret. Never upload the actual `.env` file to GitHub.
 
 ### 3. Start the backend
 
+```bash
 npm start
+```
 
-The backend runs on:
-
-http://localhost:5000
+Backend runs at `http://localhost:5000`.
 
 ### 4. Setup the frontend
 
 Open another terminal:
 
+```bash
 cd frontend
-
 npm install
-
 npm run dev
+```
 
-The frontend runs on:
-
-http://localhost:5173
+Frontend runs at `http://localhost:5173`.
 
 ## Production Build
 
 To generate the frontend production build:
 
+```bash
 cd frontend
-
 npm run build
+```
 
-The generated files will be available in the frontend/dist folder.
+The generated files will be available in `frontend/dist`.
 
 ## Database
 
 CampusVerse uses MongoDB with the local database connection configured in the backend.
 
-Database name: campusverse
+Database name: `campusverse`
 
 ## Security
 
@@ -128,4 +134,4 @@ Database name: campusverse
 
 ## Project Status
 
-CampusVerse frontend and backend development is complete. Final testing and deployment preparation are in progress.
+Development completed. Frontend production build and backend API functionality have been tested separately. Deployment has not yet been completed.
